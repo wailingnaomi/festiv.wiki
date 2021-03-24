@@ -1,5 +1,5 @@
-Code standaarden
-* We use templating engine: EJS
+Code standards
+* We use template engine: EJS
 * We write comments in English
 * We use Single Quoting in HTML, CSS, and JavaScript
 * ES6 is our standard
@@ -13,9 +13,9 @@ Responsibility
 Aidan
 * Register account and Login
 * Edit profile
-* Password hashen
+* Password hashing
 
 Naomi
 * Setting up mongoose
-* Searchbar
+* Search bar
 * Like and Dislike
