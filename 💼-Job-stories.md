@@ -17,5 +17,5 @@ A job story is a good way to make team discussions and discovery easier when des
 10. When I am looking for a match, I want to search on interests, so that I get a list of possible matches
 
 ## Selected job stories
-6.When I use the dating application for the first time, I want to be able to create an account so I can create my profile..
+6. When I use the dating application for the first time, I want to be able to create an account so I can create my profile.
 10. When I am looking for a match, I want to search on interests, so that I get a list of possible matches
