@@ -6,9 +6,9 @@ A job story is a good way to make team discussions and discovery easier when des
 1. When I am looking for a date in the dating application, I want to see what kind of music they like, so that I can see if he / she likes the same music as me.
 2. When I enter my profile in the application, I want to be able to add photos of my favorite music genres so that other users know which genres I mean.
 3. When I find someone I like in the app, I want to be able to schedule a festival date through the app, so that I can arrange everything through one application.
-4. When someone likes me through the dating app, I don't want them to be able to chat with me, so I don't get spammed with messages from people I don't like.
+4. When 
 5.When I am looking for potential matches, I want to be able to filter the search results by genre so that I can find someone with the same music taste as I do faster.
-6. When I use the dating application for the first time, I want to get help navigating the app so I know how to handle the app.
+6. When I use the dating application for the first time, I want to be able to create an account so I can create my profile.
 
 ## Naomi's job stories
 7. When I log in, I want to see potential matches, so that I can immediately start looking for a match
@@ -17,5 +17,5 @@ A job story is a good way to make team discussions and discovery easier when des
 10. When I am looking for a match, I want to search on interests, so that I get a list of possible matches
 
 ## Selected job stories
-5. When I am looking for potential matches, I want to be able to filter the search results by genre so that I can find someone with the same music taste as I do faster.
+6.When I use the dating application for the first time, I want to be able to create an account so I can create my profile..
 10. When I am looking for a match, I want to search on interests, so that I get a list of possible matches
