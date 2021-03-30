@@ -60,7 +60,8 @@ Model en schema maken
 Om data uit de database te halen hoef je nu alleen `User` te gebruiken.
 
 
-<img width="1102" alt="Schermafbeelding 2021-03-20 om 17 15 07" src="https://user-images.githubusercontent.com/55541888/113055216-9ed29200-91aa-11eb-977b-0bdb7e4a55fe.png">
+![Schermafbeelding 2021-03-30 om 22 56 04](https://user-images.githubusercontent.com/55541888/113055662-23251500-91ab-11eb-901f-9c8fcb3d46bb.png)
+
 
 
 ## Reflectie
