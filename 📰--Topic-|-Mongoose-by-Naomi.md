@@ -37,7 +37,8 @@ Het schema definieert de structuur van het document. Dit wordt gedaan door attri
 2. Het schema definiëren
 3. Het model exporteren
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/25d7a324-f9e7-4a91-8353-d725fe1f6ab5/Schermafbeelding_2021-03-20_om_17.21.12.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/25d7a324-f9e7-4a91-8353-d725fe1f6ab5/Schermafbeelding_2021-03-20_om_17.21.12.png)
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 16 58 24" src="https://user-images.githubusercontent.com/55541888/113055013-65018b80-91aa-11eb-846c-982896bbd260.png">
+
 
 ## Wat is er anders aan MongoDB dan Mongoose qua code?
 
@@ -45,17 +46,19 @@ Het schema definieert de structuur van het document. Dit wordt gedaan door attri
 
 Om data uit de database te halen, gebruik je `db.collection('userdata')`
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/914b86ee-5364-46c3-aded-66c1b2748eb8/Schermafbeelding_2021-03-20_om_17.15.49.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/914b86ee-5364-46c3-aded-66c1b2748eb8/Schermafbeelding_2021-03-20_om_17.15.49.png)
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 17 15 49" src="https://user-images.githubusercontent.com/55541888/113055109-7fd40000-91aa-11eb-98f6-028b775fd540.png">
 
 ## Mongoose
 
 Model en schema maken
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0f39b4f-51ec-4d2a-b720-500f530f8f30/Schermafbeelding_2021-03-20_om_16.58.24.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b0f39b4f-51ec-4d2a-b720-500f530f8f30/Schermafbeelding_2021-03-20_om_16.58.24.png)
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 16 58 24" src="https://user-images.githubusercontent.com/55541888/113055013-65018b80-91aa-11eb-846c-982896bbd260.png">
 
 Om data uit de database te halen hoef je nu alleen `User` te gebruiken.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/057e3938-0489-4b45-b273-88e1dde0978b/Schermafbeelding_2021-03-20_om_17.15.07.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/057e3938-0489-4b45-b273-88e1dde0978b/Schermafbeelding_2021-03-20_om_17.15.07.png)
+
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 17 15 07" src="https://user-images.githubusercontent.com/55541888/113055216-9ed29200-91aa-11eb-977b-0bdb7e4a55fe.png">
+
 
 ## Reflectie
 
