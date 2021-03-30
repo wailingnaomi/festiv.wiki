@@ -37,8 +37,9 @@ Het schema definieert de structuur van het document. Dit wordt gedaan door attri
 2. Het schema definiëren
 3. Het model exporteren
 
-<img width="1102" alt="Schermafbeelding 2021-03-20 om 16 58 24" src="https://user-images.githubusercontent.com/55541888/113055013-65018b80-91aa-11eb-846c-982896bbd260.png">
 
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 17 21 12" src="https://user-images.githubusercontent.com/55541888/113055460-e5c08780-91aa-11eb-8502-15200ef43893.png">
+ 
 
 ## Wat is er anders aan MongoDB dan Mongoose qua code?
 
@@ -52,7 +53,9 @@ Om data uit de database te halen, gebruik je `db.collection('userdata')`
 
 Model en schema maken
 
-<img width="1102" alt="Schermafbeelding 2021-03-20 om 16 58 24" src="https://user-images.githubusercontent.com/55541888/113055013-65018b80-91aa-11eb-846c-982896bbd260.png">
+
+<img width="1102" alt="Schermafbeelding 2021-03-20 om 17 21 12" src="https://user-images.githubusercontent.com/55541888/113055460-e5c08780-91aa-11eb-8502-15200ef43893.png">
+ 
 
 Om data uit de database te halen hoef je nu alleen `User` te gebruiken.
 
