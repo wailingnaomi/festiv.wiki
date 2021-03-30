@@ -60,3 +60,9 @@ Om data uit de database te halen hoef je nu alleen `User` te gebruiken.
 ## Reflectie
 
 Wat ik zelf fijn vind aan Mongoose is dat ik geen `db.collection` hoeft te gebruiken om data op te halen. Ik typ nu korter en dus efficiënter. Ik dacht dat het moeilijk zou zijn om dit te leren, maar eigenlijk was het makkelijker dan ik had gedacht. Mongoose is netjes en zorgt voor helderheid in code.
+
+## Bronnen
+* Node.js Crash Course Tutorial #9 - MongoDB, https://www.youtube.com/watch?v=bxsemcrY4gQ
+* Introduction to Mongoose for MongoDB, https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/
+* An Overview of MongoDB & Mongoose, https://medium.com/chingu/an-overview-of-mongodb-mongoose-b980858a8994
+* Mongoose, https://mongoosejs.com/
