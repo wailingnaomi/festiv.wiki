@@ -1,4 +1,4 @@
-# Password hashing (Aidan)
+# Password hashing
 I chose password hashing because our app requires a login and register system in order to work correctly and securely. 
 password hashing helps keep the passwords of individual users save.
 ## What is password hashing
@@ -16,9 +16,6 @@ Here I compare the hash of the user who is trying to log in and the hash that is
 ```
  if (await bcrypt.compare(password, user.password))
 ```
-
-# Mongoose (Naomi)
-
 
 **Sources**
 * How To Safely Store A Password. (2010, 31 januari). Codahale.Com. https://codahale.com/how-to-safely-store-a-password/
